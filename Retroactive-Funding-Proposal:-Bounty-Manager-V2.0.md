@@ -4,7 +4,7 @@
 
 **Address:** *143A8aK5Sdiyw8eHMbGKRWz1VdKg75BG2SRVXTFwyHjuujCE*
 
-**Date:** 20/03/2024
+**Date:** 20/03/2025
 
 **Requested Funding:** 64,368 USDC (59,600€, 1€ ~ 1.08 USDC on 20/03/2024)
 

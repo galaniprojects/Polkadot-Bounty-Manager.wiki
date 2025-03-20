@@ -2,7 +2,7 @@
 
 **Proponent:** galaniprojects GmbH
 
-**Proponent:** *143A8aK5Sdiyw8eHMbGKRWz1VdKg75BG2SRVXTFwyHjuujCE*
+**Address:** *143A8aK5Sdiyw8eHMbGKRWz1VdKg75BG2SRVXTFwyHjuujCE*
 
 **Date:** 20/03/2024
 

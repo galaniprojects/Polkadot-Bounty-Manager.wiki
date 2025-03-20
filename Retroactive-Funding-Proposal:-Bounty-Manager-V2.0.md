@@ -52,7 +52,7 @@ Our decision to implement these features upfront reflects our commitment to deli
 As outlined in our initial proposal, we have expanded the curator-specific UI to include a dedicated view for all Polkadot users. This allows anyone to browse bounties, review past activities, and gain insight into how treasury funds are allocated.
 
 
-![Screenshot 2025-03-20 at 16.21.27](https://hackmd.io/_uploads/S11qG2F2yx.png)
+![Screenshot 2025-03-20 at 16 21 27](https://github.com/user-attachments/assets/aa5d8a3d-0f53-45fa-b369-68878090871e)
 
 
 
@@ -61,7 +61,7 @@ By broadening access beyond curators, we aim to foster greater engagement, trans
 
 
     
-![Screenshot 2025-03-19 at 17.36.01](https://hackmd.io/_uploads/SyX3M2F21e.png)
+![Screenshot 2025-03-19 at 17 36 01](https://github.com/user-attachments/assets/3971f5d1-735b-4168-9892-a5171400618d)
 
 
 
@@ -72,7 +72,7 @@ Maintaining our commitment to usability, we have developed the UI with a respons
 
 
                     
-![Screenshot 2025-03-19 at 17.39.53](https://hackmd.io/_uploads/SkETG2th1e.png)
+![Screenshot 2025-03-19 at 17 39 53](https://github.com/user-attachments/assets/0af60b03-6fe7-48d8-9616-b973b62b71d7)
 
 
 
@@ -101,7 +101,7 @@ These include:
   <summary>Click to Show Image</summary>
 
 
-![Mar-20-2025 15-16-36](https://hackmd.io/_uploads/SygcmjF3ke.gif)
+![Mar-20-2025 15-16-36](https://github.com/user-attachments/assets/f416dacf-c941-4f1d-9502-b211b83fc432)
 
 
 
@@ -116,7 +116,8 @@ These include:
 <details style="margin-left: 20px;">
   <summary>Click to Show Image</summary>
 
-  ![Mar-20-2025 15-00-27](https://hackmd.io/_uploads/ByZikst31x.gif)
+![Mar-20-2025 15-00-27](https://github.com/user-attachments/assets/d68fb84b-a906-4a2b-aa21-3024467f6988)
+
 
 </details>
 
@@ -128,7 +129,8 @@ These include:
 <details style="margin-left: 20px;">
   <summary>Click to Show Image</summary>
 
-![Mar-20-2025 15-10-16](https://hackmd.io/_uploads/rJX7Mst2Jg.gif)
+![Mar-20-2025 15-10-16](https://github.com/user-attachments/assets/ccdd1546-db5f-4248-a9ef-1d477817e517)
+
 </details>
 
 
@@ -152,7 +154,7 @@ Drawing inspiration from modern software design standards, we have created a str
 Dark mode is also coming along soon!
 
 
-![Screenshot 2025-03-17 at 11.37.56](https://hackmd.io/_uploads/SJRJX2Y3Jg.png)
+![Screenshot 2025-03-17 at 11 37 56](https://github.com/user-attachments/assets/20e8ee25-c0c1-40b1-a2f2-8d83a22c8876)
 
 
 

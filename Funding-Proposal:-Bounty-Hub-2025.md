@@ -8,7 +8,7 @@
 
 **Date:** 13/05/2025
 
-**Requested Funding:** 98905 USDC (89,040€, 1€ ~ 1.11USDC on 13/05/2025)
+**Requested Funding:** 98,905 USDC (89,040€, 1€ ~ 1.11USDC on 13/05/2025)
 
 **Short description:** 
 
@@ -75,7 +75,7 @@ This can be further expanded in future milestones, to include a connection to a 
 
 ## Prototype Demonstration
 
-Follow the Figma link for a clickable prototype demonstration of how we imagine these features: [Prototype User Flow](https://www.figma.com/proto/gcZOKpx5IwW2vuq9M0aMZW/M3-Bounty-Manager-v2.0?page-id=59770%3A22689&node-id=59795-6579&p=f&viewport=-1421%2C1273%2C0.71&t=Gn6kdEAxKbvD3sM9-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=59795%3A6579).
+Follow the Figma link for a clickable prototype demonstration of how we visualize these features: [Prototype User Flow](https://www.figma.com/proto/gcZOKpx5IwW2vuq9M0aMZW/M3-Bounty-Manager-v2.0?page-id=59770%3A22689&node-id=59795-6579&p=f&viewport=-1421%2C1273%2C0.71&t=Gn6kdEAxKbvD3sM9-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=59795%3A6579).
 
 
 # Ecosystem Fit & Community Feedback
@@ -156,7 +156,7 @@ We ask for payment in USDC. We cannot accept USDT since we are based in Europe a
    </td>
    <td><strong>€84,000</strong>
    </td>
-   <td><strong>93300 USDC</strong>
+   <td><strong>93,300 USDC</strong>
    </td>
   </tr>
   <tr>
@@ -164,7 +164,7 @@ We ask for payment in USDC. We cannot accept USDT since we are based in Europe a
    </td>
    <td><strong>€5,040</strong>
    </td>
-   <td><strong>5498 USDC</strong>
+   <td><strong>5,498 USDC</strong>
    </td>
   </tr>
   <tr>
@@ -172,7 +172,7 @@ We ask for payment in USDC. We cannot accept USDT since we are based in Europe a
    </td>
    <td><strong>€89,040</strong>
    </td>
-   <td><strong>98905 USDC</strong>
+   <td><strong>98,905 USDC</strong>
    </td>
   </tr>
 </table>

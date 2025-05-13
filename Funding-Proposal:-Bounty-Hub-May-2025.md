@@ -148,7 +148,7 @@ We ask for payment in USDC. We cannot accept USDT since we are based in Europe a
    </td>
    <td>Cost in Euro
    </td>
-   <td>Cost in USDC (1€ = 1.11 USDC on 13.05.2025)
+   <td>Cost in USDC (1€ ~ 1.11 USDC on 13.05.2025)
    </td>
   </tr>
   <tr>
@@ -164,7 +164,7 @@ We ask for payment in USDC. We cannot accept USDT since we are based in Europe a
    </td>
    <td><strong>€5,040</strong>
    </td>
-   <td><strong>5,498 USDC</strong>
+   <td><strong>5,605 USDC</strong>
    </td>
   </tr>
   <tr>
